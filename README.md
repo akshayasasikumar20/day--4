@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/akshayasasikumar20/day--4/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
+| [2351-first-letter-to-appear-twice](https://github.com/akshayasasikumar20/day--4/tree/master/2351-first-letter-to-appear-twice) |
 ## String
 |  |
 | ------- |
@@ -14,10 +15,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/akshayasasikumar20/day--4/tree/master/0392-is-subsequence) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/akshayasasikumar20/day--4/tree/master/0557-reverse-words-in-a-string-iii) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/akshayasasikumar20/day--4/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
+| [2351-first-letter-to-appear-twice](https://github.com/akshayasasikumar20/day--4/tree/master/2351-first-letter-to-appear-twice) |
 ## Counting
 |  |
 | ------- |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/akshayasasikumar20/day--4/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
+| [2351-first-letter-to-appear-twice](https://github.com/akshayasasikumar20/day--4/tree/master/2351-first-letter-to-appear-twice) |
 ## Two Pointers
 |  |
 | ------- |
@@ -45,4 +48,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/akshayasasikumar20/day--4/tree/master/0392-is-subsequence) |
+## Bit Manipulation
+|  |
+| ------- |
+| [2351-first-letter-to-appear-twice](https://github.com/akshayasasikumar20/day--4/tree/master/2351-first-letter-to-appear-twice) |
 <!---LeetCode Topics End-->
